@@ -30,7 +30,7 @@ I don’t just build apps — I build **smart applications**.
 
 ### 💡 Languages
 
-`JavaScript` `TypeScript` `PHP`
+`JavaScript` `TypeScript` `C#` `PHP`
 
 ### ⚙️ Frontend
 
@@ -38,7 +38,7 @@ I don’t just build apps — I build **smart applications**.
 
 ### 🔧 Backend
 
-`Node.js` `Express.js` `NestJS` `Laravel`
+`Node.js` `Express.js` `NestJS` `ASP.NET` `Laravel`
 
 ### 🗄️ Databases
 
